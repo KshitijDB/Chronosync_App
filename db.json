@@ -19,7 +19,7 @@
   "tasks": [
     {
       "id": "task_2",
-      "description": "Purge main re",
+      "description": "Analyze user and business requirements",
       "clearanceRequired": "LEVEL_2",
       "expirationTimestamp": 1790000000000
     }
