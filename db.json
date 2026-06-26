@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "username": "administrator",
+      "password": "administrator",
+      "clearance": "LEVEL_3"
+    },
+    {
+      "username": "contributor",
+      "password": "contributor",
+      "clearance": "LEVEL_2"
+    },
+    {
+      "username": "member",
+      "password": "member",
+      "clearance": "LEVEL_1"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_2",
+      "description": "Purge main re",
+      "clearanceRequired": "LEVEL_2",
+      "expirationTimestamp": 1790000000000
+    }
+  ]
+}
